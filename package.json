@@ -1,0 +1,26 @@
+{
+  "name": "teste-de-carga",
+  "version": "1.0.0",
+  "description": "Teste de carga com K6 para download de PDF",
+  "main": "index.js",
+  "scripts": {
+    "test": "k6 run load-test.js",
+    "test:quick": "k6 run quick-test.js",
+    "test:smoke": "k6 run --vus 1 --duration 30s load-test.js",
+    "test:load": "k6 run --vus 10 --duration 60s load-test.js",
+    "test:stress": "k6 run --vus 50 --duration 120s load-test.js",
+    "test:spike": "k6 run spike-test.js",
+    "test:soak": "k6 run soak-test.js"
+  },
+  "keywords": [
+    "k6",
+    "load-testing",
+    "performance",
+    "pdf-download"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "k6": "^0.47.0"
+  }
+} 
